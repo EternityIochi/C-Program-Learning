@@ -69,15 +69,39 @@
 //     return 0;
 // }
 
-int main() {
-    char c = 0;
-    scanf("%c", &c);
-    printf("%c\n", c);
-    char c2 = 0;
-    scanf("%c", &c2);
-    printf("%c\n", c2);
+// int main() {
+//     char c = 0;
+//     scanf("%c", &c);
+//     printf("%c\n", c);
+//     char c2 = 0;
+//     scanf("%c", &c2);
+//     printf("%c\n", c2);
 
-    printf("%s\n", "Hello World!");
-    printf("Change World\n");
-    return 0;
-}
+//     printf("%s\n", "Hello World!");
+//     printf("Change World\n");
+//     return 0;
+// }
+
+// int main() {
+//     int a = 10;
+//     // a = a + 5;
+//     a += 5;
+//     printf("a = %d\n", a);
+//     return 0;
+// }
+
+// int main() {
+//     int a = 10;
+//     int b = 10;
+//     int c = 10;
+//     b = a++; // 10
+//     c = --b; // 9
+
+//     // a = 11; b = 9; c = 9;
+
+//     int r = a * b - c;
+
+//     printf("a=%d b=%d c=%d\n", a, b, c);
+//     printf("%d\n", r);  //91
+//     return 0;
+// }
