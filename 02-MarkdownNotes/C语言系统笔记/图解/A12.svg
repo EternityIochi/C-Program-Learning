@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="447" viewBox="0 0 1000 447" role="img" aria-labelledby="title">
+<title id="title">从五对输入到四条有效记录</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="447" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">从五对输入到四条有效记录</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">A12</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<rect x="34" y="97" width="282.6666666666667" height="76" rx="10" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="175.33333333333334" y="130" fill="#162F4B" font-size="23" font-weight="700" text-anchor="middle">准备输入流</text>
+<text x="175.33333333333334" y="157" fill="#162F4B" font-size="19" font-weight="500" text-anchor="middle">写入并移到开头</text>
+<rect x="358.6666666666667" y="97" width="282.6666666666667" height="76" rx="10" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="500" y="130" fill="#8C440A" font-size="23" font-weight="700" text-anchor="middle">逐对检查</text>
+<text x="500" y="157" fill="#8C440A" font-size="19" font-weight="500" text-anchor="middle">排除 5 号的 101 分</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="319.6666666666667,135 353.6666666666667,135"/>
+<rect x="683.3333333333334" y="97" width="282.6666666666667" height="76" rx="10" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="824.6666666666667" y="130" fill="#006958" font-size="23" font-weight="700" text-anchor="middle">累加有效成绩</text>
+<text x="824.6666666666667" y="157" fill="#006958" font-size="19" font-weight="500" text-anchor="middle">n = 4，sum = 343</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="644.3333333333334,135 678.3333333333334,135"/>
+<text x="32" y="240" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">排序前</text>
+<rect x="162" y="206" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="260.625" y="240" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">1 / 72</text>
+<rect x="364.25" y="206" width="197.25" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="462.875" y="240" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">4 / 95</text>
+<rect x="566.5" y="206" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="665.125" y="240" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">3 / 81</text>
+<rect x="768.75" y="206" width="197.25" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="867.375" y="240" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">2 / 95</text>
+<text x="32" y="307" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">排序后</text>
+<rect x="162" y="273" width="197.25" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="260.625" y="307" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">2 / 95</text>
+<rect x="364.25" y="273" width="197.25" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="462.875" y="307" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">4 / 95</text>
+<rect x="566.5" y="273" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="665.125" y="307" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">3 / 81</text>
+<rect x="768.75" y="273" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="867.375" y="307" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">1 / 72</text>
+<text x="500" y="369" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">每格为“学号 / 成绩”。同分的两条记录按学号升序排列。</text>
+<text x="500" y="407" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">平均值只取决于进入数组的四条记录，排序前后都是 343 ÷ 4 = 85.75。</text>
+</g>
+</svg>

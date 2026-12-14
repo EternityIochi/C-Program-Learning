@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="495" viewBox="0 0 1000 495" role="img" aria-labelledby="title">
+<title id="title">同一个 pick，交给两种比较规则</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="495" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">同一个 pick，交给两种比较规则</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">A07</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<rect x="325" y="95" width="350" height="76" rx="10" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="500" y="128" fill="#162F4B" font-size="23" font-weight="700" text-anchor="middle">输入数组</text>
+<text x="500" y="155" fill="#162F4B" font-size="19" font-weight="500" text-anchor="middle">72，95，81，95</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="500,171 500,193 250,193 250,220"/>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="500,193 750,193 750,220"/>
+<rect x="60" y="225" width="380" height="76" rx="10" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="250" y="258" fill="#006958" font-size="23" font-weight="700" text-anchor="middle">higher(x, y)</text>
+<text x="250" y="285" fill="#006958" font-size="19" font-weight="500" text-anchor="middle">x &gt; y 时更新 k</text>
+<rect x="560" y="225" width="380" height="76" rx="10" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="750" y="258" fill="#3943A4" font-size="23" font-weight="700" text-anchor="middle">lower(x, y)</text>
+<text x="750" y="285" fill="#3943A4" font-size="19" font-weight="500" text-anchor="middle">x &lt; y 时更新 k</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="250,301 250,333"/>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="750,301 750,333"/>
+<rect x="60" y="337" width="380" height="76" rx="10" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="250" y="370" fill="#006958" font-size="23" font-weight="700" text-anchor="middle">k：0 → 1 → 1 → 1</text>
+<text x="250" y="397" fill="#006958" font-size="19" font-weight="500" text-anchor="middle">返回下标 1，值为 95</text>
+<rect x="560" y="337" width="380" height="76" rx="10" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="750" y="370" fill="#3943A4" font-size="23" font-weight="700" text-anchor="middle">k：0 → 0 → 0 → 0</text>
+<text x="750" y="397" fill="#3943A4" font-size="19" font-weight="500" text-anchor="middle">返回下标 0，值为 72</text>
+<text x="500" y="455" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">每一步由 pick 决定比较哪两个元素，回调只决定是否换掉当前候选。</text>
+</g>
+</svg>

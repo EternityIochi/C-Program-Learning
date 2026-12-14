@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="389" viewBox="0 0 1000 389" role="img" aria-labelledby="title">
+<title id="title">源文件如何变成一次运行</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="389" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">源文件如何变成一次运行</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">B01</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<rect x="34" y="98" width="201.5" height="76" rx="10" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="134.75" y="131" fill="#162F4B" font-size="23" font-weight="700" text-anchor="middle">预处理</text>
+<text x="134.75" y="158" fill="#162F4B" font-size="19" font-weight="500" text-anchor="middle">demo.c → demo.i</text>
+<rect x="277.5" y="98" width="201.5" height="76" rx="10" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="378.25" y="131" fill="#3943A4" font-size="23" font-weight="700" text-anchor="middle">编译</text>
+<text x="378.25" y="158" fill="#3943A4" font-size="19" font-weight="500" text-anchor="middle">demo.i → demo.s</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="238.5,136 272.5,136"/>
+<rect x="521" y="98" width="201.5" height="76" rx="10" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="621.75" y="131" fill="#3943A4" font-size="23" font-weight="700" text-anchor="middle">汇编</text>
+<text x="621.75" y="158" fill="#3943A4" font-size="19" font-weight="500" text-anchor="middle">demo.s → demo.o</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="482,136 516,136"/>
+<rect x="764.5" y="98" width="201.5" height="76" rx="10" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="865.25" y="131" fill="#006958" font-size="23" font-weight="700" text-anchor="middle">链接</text>
+<text x="865.25" y="158" fill="#006958" font-size="19" font-weight="500" text-anchor="middle">生成 demo.exe</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="725.5,136 759.5,136"/>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="875,174 875,204 500,204 500,226"/>
+<rect x="342" y="230" width="316" height="76" rx="10" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="500" y="263" fill="#006958" font-size="23" font-weight="700" text-anchor="middle">进入 main</text>
+<text x="500" y="290" fill="#006958" font-size="19" font-weight="500" text-anchor="middle">执行两次输出调用</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="342,268 293,268"/>
+<rect x="36" y="230" width="250" height="76" rx="10" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="161" y="263" fill="#162F4B" font-size="23" font-weight="700" text-anchor="middle">标准输出</text>
+<text x="161" y="290" fill="#162F4B" font-size="19" font-weight="500" text-anchor="middle">终端里的两行文字</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="658,268 707,268"/>
+<rect x="712" y="230" width="250" height="76" rx="10" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="837" y="263" fill="#8C440A" font-size="23" font-weight="700" text-anchor="middle">返回值 0</text>
+<text x="837" y="290" fill="#8C440A" font-size="19" font-weight="500" text-anchor="middle">交给启动程序的环境</text>
+<text x="500" y="349" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">编译器通常把中间文件放在临时位置。只有链接成功后，才运行本次构建的程序。</text>
+</g>
+</svg>

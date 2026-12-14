@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="358" viewBox="0 0 1000 358" role="img" aria-labelledby="title">
+<title id="title">调用两次 tick：谁重新开始，谁保留上次结果</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="358" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">调用两次 tick：谁重新开始，谁保留上次结果</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">B02</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<text x="32" y="128" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">执行时刻</text>
+<rect x="162" y="94" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="260.625" y="128" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">进入第 1 次</text>
+<rect x="364.25" y="94" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="462.875" y="128" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">加 2 后</text>
+<rect x="566.5" y="94" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="665.125" y="128" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">进入第 2 次</text>
+<rect x="768.75" y="94" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="867.375" y="128" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">再加 2 后</text>
+<text x="32" y="192" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">local</text>
+<rect x="162" y="158" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="260.625" y="192" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">0</text>
+<rect x="364.25" y="158" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="462.875" y="192" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">2</text>
+<rect x="566.5" y="158" width="197.25" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="665.125" y="192" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">0</text>
+<rect x="768.75" y="158" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="867.375" y="192" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">2</text>
+<text x="32" y="256" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">total</text>
+<rect x="162" y="222" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="260.625" y="256" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">0</text>
+<rect x="364.25" y="222" width="197.25" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="462.875" y="256" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">2</text>
+<rect x="566.5" y="222" width="197.25" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="665.125" y="256" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">2</text>
+<rect x="768.75" y="222" width="197.25" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="867.375" y="256" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">4</text>
+<text x="500" y="318" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">第二次进入时，新的 local 从 0 开始。静态对象 total 仍保存上次留下的 2。</text>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="428" viewBox="0 0 1000 428" role="img" aria-labelledby="title">
+<title id="title">从偏移量 2 开始读取两条记录</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="428" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">从偏移量 2 开始读取两条记录</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">A11</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<text x="32" y="129" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">文件偏移</text>
+<rect x="162" y="95" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="226.91666666666669" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">0</text>
+<rect x="296.83333333333337" y="95" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="361.75000000000006" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">1</text>
+<rect x="431.66666666666674" y="95" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="496.5833333333334" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">2</text>
+<rect x="566.5000000000001" y="95" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="631.4166666666667" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">3</text>
+<rect x="701.3333333333335" y="95" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="766.2500000000001" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">4</text>
+<rect x="836.1666666666669" y="95" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="901.0833333333335" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">5</text>
+<text x="32" y="194" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">文件内容</text>
+<rect x="162" y="160" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="226.91666666666669" y="194" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">7</text>
+<rect x="296.83333333333337" y="160" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="361.75000000000006" y="194" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">89</text>
+<rect x="431.66666666666674" y="160" width="129.83333333333334" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="496.5833333333334" y="194" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">8</text>
+<rect x="566.5000000000001" y="160" width="129.83333333333334" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="631.4166666666667" y="194" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">95</text>
+<rect x="701.3333333333335" y="160" width="129.83333333333334" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="766.2500000000001" y="194" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">9</text>
+<rect x="836.1666666666669" y="160" width="129.83333333333334" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="901.0833333333335" y="194" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">76</text>
+<text x="32" y="259" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">读取范围</text>
+<rect x="162" y="225" width="264.6666666666667" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="294.33333333333337" y="259" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">跳过第 1 条</text>
+<rect x="431.6666666666667" y="225" width="264.6666666666667" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="564" y="259" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">读取第 2 条</text>
+<rect x="701.3333333333334" y="225" width="264.6666666666667" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="833.6666666666667" y="259" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">读取第 3 条</text>
+<text x="32" y="324" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">到达内存</text>
+<rect x="162" y="290" width="264.6666666666667" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="294.33333333333337" y="324" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">不写入缓冲区</text>
+<rect x="431.6666666666667" y="290" width="264.6666666666667" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="564" y="324" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">buf[0]</text>
+<rect x="701.3333333333334" y="290" width="264.6666666666667" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="833.6666666666667" y="324" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">buf[1]</text>
+<text x="500" y="388" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">从偏移 2 开始，共复制 4 个字节。每个元素宽 2 字节，fread 返回 2。</text>
+</g>
+</svg>

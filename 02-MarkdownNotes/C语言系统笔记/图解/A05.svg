@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="396" viewBox="0 0 1000 396" role="img" aria-labelledby="title">
+<title id="title">结构体布局：从成员偏移看填充</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="396" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">结构体布局：从成员偏移看填充</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">A05</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<text x="32" y="129" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">字节偏移</text>
+<rect x="162" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="184.78125" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">0</text>
+<rect x="212.5625" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="235.34375" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">1</text>
+<rect x="263.125" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="285.90625" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">2</text>
+<rect x="313.6875" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="336.46875" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">3</text>
+<rect x="364.25" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="387.03125" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">4</text>
+<rect x="414.8125" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="437.59375" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">5</text>
+<rect x="465.375" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="488.15625" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">6</text>
+<rect x="515.9375" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="538.71875" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">7</text>
+<rect x="566.5" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="589.28125" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">8</text>
+<rect x="617.0625" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="639.84375" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">9</text>
+<rect x="667.625" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="690.40625" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">10</text>
+<rect x="718.1875" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="740.96875" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">11</text>
+<rect x="768.75" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="791.53125" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">12</text>
+<rect x="819.3125" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="842.09375" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">13</text>
+<rect x="869.875" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="892.65625" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">14</text>
+<rect x="920.4375" y="95" width="45.5625" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="943.21875" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">15</text>
+<text x="32" y="194" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">原声明</text>
+<rect x="162" y="160" width="49" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="186.5" y="194" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">级</text>
+<rect x="216" y="160" width="147" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="289.5" y="194" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">填充 3</text>
+<rect x="368" y="160" width="196" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="466" y="194" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">id · 4</text>
+<rect x="569" y="160" width="294" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="716" y="194" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">name · 6</text>
+<rect x="868" y="160" width="98" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="917" y="194" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">补 2</text>
+<text x="32" y="259" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">调整顺序</text>
+<rect x="162" y="225" width="196" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="260" y="259" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">id · 4</text>
+<rect x="363" y="225" width="294" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="510" y="259" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">name · 6</text>
+<rect x="662" y="225" width="49" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="686.5" y="259" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">级</text>
+<rect x="716" y="225" width="49" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="740.5" y="259" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">补</text>
+<rect x="770" y="225" width="196" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="868" y="259" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">节约 4 字节</text>
+<text x="500" y="319" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">示意条件：int 占 4 字节并按 4 字节对齐，等级占 1 字节，姓名数组占 6 字节。</text>
+<text x="500" y="356" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">第一种布局占 16 字节，第二种占 12 字节；具体布局以本机测量为准。</text>
+</g>
+</svg>

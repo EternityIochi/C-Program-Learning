@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="437" viewBox="0 0 1000 437" role="img" aria-labelledby="title">
+<title id="title">输入流中的空格也会被读取</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="437" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">输入流中的空格也会被读取</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">B05</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<text x="32" y="129" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">输入字节</text>
+<rect x="162" y="95" width="84.88888888888889" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="204.44444444444446" y="129" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">7</text>
+<rect x="251.88888888888889" y="95" width="84.88888888888889" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="294.3333333333333" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">空格</text>
+<rect x="341.77777777777777" y="95" width="84.88888888888889" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="384.22222222222223" y="129" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">8</text>
+<rect x="431.66666666666663" y="95" width="84.88888888888889" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="474.1111111111111" y="129" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">9</text>
+<rect x="521.5555555555555" y="95" width="84.88888888888889" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="564" y="129" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">.</text>
+<rect x="611.4444444444445" y="95" width="84.88888888888889" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="653.8888888888889" y="129" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">5</text>
+<rect x="701.3333333333334" y="95" width="84.88888888888889" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="743.7777777777778" y="129" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">空格</text>
+<rect x="791.2222222222223" y="95" width="84.88888888888889" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="833.6666666666667" y="129" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">A</text>
+<rect x="881.1111111111112" y="95" width="84.88888888888889" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="923.5555555555557" y="129" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">换行</text>
+<text x="32" y="194" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">先读两项</text>
+<rect x="162" y="160" width="87.66666666666667" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="205.83333333333334" y="194" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">%d</text>
+<rect x="254.66666666666669" y="160" width="87.66666666666667" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="298.5" y="194" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">跳过</text>
+<rect x="347.33333333333337" y="160" width="350.6666666666667" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="522.6666666666667" y="194" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">%lf</text>
+<rect x="703" y="160" width="263" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="834.5" y="194" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">下一次从此处开始</text>
+<text x="32" y="269" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">使用 %c</text>
+<rect x="162" y="235" width="399.5" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="361.75" y="269" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">读走空格</text>
+<rect x="566.5" y="235" width="399.5" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="766.25" y="269" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">A 和换行仍在流中</text>
+<text x="32" y="334" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">使用 ␣%c</text>
+<rect x="162" y="300" width="264.6666666666667" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="294.33333333333337" y="334" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">跳过空格</text>
+<rect x="431.6666666666667" y="300" width="264.6666666666667" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="564" y="334" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">读走 A</text>
+<rect x="701.3333333333334" y="300" width="264.6666666666667" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="833.6666666666667" y="334" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">换行仍在流中</text>
+<text x="500" y="397" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">两种写法都返回 3。第三个变量的值却不同，需另查等级是否合法。</text>
+</g>
+</svg>

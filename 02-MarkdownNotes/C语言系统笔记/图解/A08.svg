@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="487" viewBox="0 0 1000 487" role="img" aria-labelledby="title">
+<title id="title">比较器只回答这一对记录谁在前</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="487" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">比较器只回答这一对记录谁在前</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">A08</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<rect x="330" y="97" width="340" height="76" rx="10" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="500" y="130" fill="#3943A4" font-size="23" font-weight="700" text-anchor="middle">成绩相等吗？</text>
+<text x="500" y="157" fill="#3943A4" font-size="19" font-weight="500" text-anchor="middle">左 x，右 y</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="500,173 500,198 254,198 254,240"/>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none" marker-end="url(#arr)" points="500,198 746,198 746,240"/>
+<text x="275" y="227" fill="#006958" font-size="19" font-weight="600" text-anchor="start">是</text>
+<text x="768" y="227" fill="#8C440A" font-size="19" font-weight="600" text-anchor="start">否</text>
+<rect x="40" y="245" width="428" height="76" rx="10" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="254" y="278" fill="#006958" font-size="23" font-weight="700" text-anchor="middle">再看学号</text>
+<text x="254" y="305" fill="#006958" font-size="19" font-weight="500" text-anchor="middle">学号小的排在前面</text>
+<rect x="532" y="245" width="428" height="76" rx="10" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="746" y="278" fill="#8C440A" font-size="23" font-weight="700" text-anchor="middle">只看成绩</text>
+<text x="746" y="305" fill="#8C440A" font-size="19" font-weight="500" text-anchor="middle">分数高的排在前面</text>
+<text x="32" y="386" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">返回值</text>
+<rect x="162" y="352" width="264.6666666666667" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="294.33333333333337" y="386" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">负数：左在前</text>
+<rect x="431.6666666666667" y="352" width="264.6666666666667" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="564" y="386" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">零：同等顺序</text>
+<rect x="701.3333333333334" y="352" width="264.6666666666667" height="52" rx="6" fill="#FFECD2" stroke="#8C440A" stroke-opacity=".18"/>
+<text x="833.6666666666667" y="386" fill="#8C440A" font-size="22" font-weight="600" text-anchor="middle">正数：右在前</text>
+<text x="500" y="447" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">例如左 (4, 95)、右 (2, 95)：先走左分支，再按学号比较，返回正数。</text>
+</g>
+</svg>

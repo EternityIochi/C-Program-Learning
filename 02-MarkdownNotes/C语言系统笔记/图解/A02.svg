@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title">
+<title id="title">同一个起点，三种不同的步长</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587187"/></marker></defs>
+<rect width="1000" height="420" fill="#F9FBFE" rx="14"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif">
+<text x="36" y="49" fill="#162F4B" font-size="28" font-weight="700" text-anchor="start">同一个起点，三种不同的步长</text>
+<text x="960" y="47" fill="#006958" font-size="22" font-weight="700" text-anchor="end">A02</text>
+<polyline stroke="#587187" stroke-width="2.4" stroke-linejoin="round" fill="none"  points="36,69 964,69"/>
+<text x="32" y="127" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">a 的内容</text>
+<rect x="162" y="93" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="226.91666666666669" y="127" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">1</text>
+<rect x="296.83333333333337" y="93" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="361.75000000000006" y="127" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">2</text>
+<rect x="431.66666666666674" y="93" width="129.83333333333334" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="496.5833333333334" y="127" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">3</text>
+<rect x="566.5000000000001" y="93" width="129.83333333333334" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="631.4166666666667" y="127" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">4</text>
+<rect x="701.3333333333335" y="93" width="129.83333333333334" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="766.2500000000001" y="127" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">5</text>
+<rect x="836.1666666666669" y="93" width="129.83333333333334" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="901.0833333333335" y="127" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">6</text>
+<text x="32" y="192" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">a[0] + 1</text>
+<rect x="162" y="158" width="133.16666666666666" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="228.58333333333331" y="192" fill="#3943A4" font-size="20" font-weight="600" text-anchor="middle">跨 1 个 int</text>
+<rect x="300.16666666666663" y="158" width="665.8333333333333" height="52" rx="6" fill="#E8EFF6" stroke="#162F4B" stroke-opacity=".18"/>
+<text x="633.0833333333333" y="192" fill="#162F4B" font-size="22" font-weight="600" text-anchor="middle">到达第 1 行的第 2 个整数</text>
+<text x="32" y="257" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">a + 1</text>
+<rect x="162" y="223" width="399.5" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="361.75" y="257" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">跨一行，3 个 int</text>
+<rect x="566.5" y="223" width="399.5" height="52" rx="6" fill="#D7F3EB" stroke="#006958" stroke-opacity=".18"/>
+<text x="766.25" y="257" fill="#006958" font-size="22" font-weight="600" text-anchor="middle">到达第 2 行开头</text>
+<text x="32" y="322" fill="#162F4B" font-size="20" font-weight="600" text-anchor="start">&amp;a + 1</text>
+<rect x="162" y="288" width="804" height="52" rx="6" fill="#E7E8FE" stroke="#3943A4" stroke-opacity=".18"/>
+<text x="564" y="322" fill="#3943A4" font-size="22" font-weight="600" text-anchor="middle">跨过整个矩阵，6 个 int → 尾后位置</text>
+<text x="500" y="380" fill="#162F4B" font-size="21" font-weight="500" text-anchor="middle">指针类型决定步长。尾后位置可以用来判定循环结束，不能解引用。</text>
+</g>
+</svg>
